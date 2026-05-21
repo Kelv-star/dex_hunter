@@ -1,0 +1,29 @@
+# --- Secrets (NEVER commit) ---
+.env
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# --- Virtual environment ---
+.venv/
+venv/
+env/
+
+# --- Logs ---
+*.log
+*.err.log
+
+# --- Runtime state ---
+bot.lock
+user_filters.json
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
