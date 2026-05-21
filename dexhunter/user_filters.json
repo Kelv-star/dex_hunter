@@ -1,0 +1,21 @@
+{
+  "7288771547": {
+    "age_unit": "auto",
+    "allowed_chains": [],
+    "allowed_sources": [
+      "dexscreener"
+    ],
+    "fresh_launch_only": false,
+    "max_age_minutes": null,
+    "max_market_cap": null,
+    "min_discord_members": null,
+    "min_holders": null,
+    "min_liquidity": null,
+    "min_market_cap": null,
+    "min_telegram_members": null,
+    "min_volume": null,
+    "min_x_followers": null,
+    "paused": true,
+    "verified_only": false
+  }
+}
